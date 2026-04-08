@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "465484056366",
+    "firebase_url": "https://mt-week5-default-rtdb.firebaseio.com",
+    "project_id": "mt-week5",
+    "storage_bucket": "mt-week5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465484056366:android:9ab4386e8d95ad322c1cbf",
+        "android_client_info": {
+          "package_name": "com.example.evelab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyLi9BoobyJCgIbq_UdrVvMoqBH2LYxzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
